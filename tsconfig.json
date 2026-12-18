@@ -16,5 +16,5 @@
     "scripts/**/*.ts",
     "tests/**/*.ts",
     "types/**/*.ts"
-  ]
+  ],
 }
