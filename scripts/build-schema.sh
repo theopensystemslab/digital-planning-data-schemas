@@ -19,5 +19,5 @@ for i in "${!dirs[@]}"; do
 
   echo "Building schema for $type from directory /$dir"
 
-  pnpm ts-json-schema-generator --path "types/schemas/${dir}/*.ts" --out "schemas/${dir}.json" --type "$type" --tsconfig tsconfig.build-schema.json --id "$version" --no-top-ref
+  pnpm ts-json-schema-generator --path "types/schemas/${dir}/*.ts" --out "schemas/${dir}.json" --type "$type" --id "$version" --no-top-ref
 done

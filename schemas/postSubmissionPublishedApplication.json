@@ -45022,11 +45022,6 @@
               "description": "When comment was validated"
             }
           },
-          "required": [
-            "submittedAt",
-            "validatedAt",
-            "publishedAt"
-          ],
           "type": "object"
         },
         "sentiment": {
@@ -45069,7 +45064,9 @@
       "additionalProperties": false,
       "properties": {
         "sentiment": {
-          "additionalProperties": false,
+          "additionalProperties": {
+            "type": "number"
+          },
           "description": "Comment number broken down by sentiment count",
           "properties": {
             "neutral": {
@@ -45465,11 +45462,6 @@
               "description": "When comment was validated"
             }
           },
-          "required": [
-            "submittedAt",
-            "validatedAt",
-            "publishedAt"
-          ],
           "type": "object"
         },
         "sentiment": {
@@ -45511,7 +45503,9 @@
       "additionalProperties": false,
       "properties": {
         "sentiment": {
-          "additionalProperties": false,
+          "additionalProperties": {
+            "type": "number"
+          },
           "description": "Comment number broken down by sentiment count",
           "properties": {
             "amendmentsNeeded": {
