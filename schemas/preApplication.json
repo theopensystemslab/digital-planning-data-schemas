@@ -8288,6 +8288,24 @@
           "additionalProperties": false,
           "properties": {
             "description": {
+              "const": "Primary / Preparatory School",
+              "type": "string"
+            },
+            "value": {
+              "const": "commercial.education.school.primary",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
               "const": "Non State Primary / Preparatory School",
               "type": "string"
             },
@@ -9890,6 +9908,24 @@
           "additionalProperties": false,
           "properties": {
             "description": {
+              "const": "Private / Social Club",
+              "type": "string"
+            },
+            "value": {
+              "const": "commercial.leisure.club",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
               "const": "Licensed Private Members’ Club",
               "type": "string"
             },
@@ -10399,6 +10435,24 @@
             },
             "value": {
               "const": "commercial.leisure.museum.transport",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
+              "const": "Amusement / Theme / Wildlife Park",
+              "type": "string"
+            },
+            "value": {
+              "const": "commercial.leisure.park",
               "type": "string"
             }
           },
@@ -11366,6 +11420,24 @@
           "additionalProperties": false,
           "properties": {
             "description": {
+              "const": "Government Service",
+              "type": "string"
+            },
+            "value": {
+              "const": "commercial.office.workspace.gov",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
               "const": "Local Government Service",
               "type": "string"
             },
@@ -11803,6 +11875,24 @@
             },
             "value": {
               "const": "commercial.retail.visitorInformation",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
+              "const": "Services",
+              "type": "string"
+            },
+            "value": {
+              "const": "commercial.services",
               "type": "string"
             }
           },
@@ -12374,6 +12464,24 @@
           "additionalProperties": false,
           "properties": {
             "description": {
+              "const": "Rail Transport",
+              "type": "string"
+            },
+            "value": {
+              "const": "commercial.transport.rail",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
               "const": "Monorail",
               "type": "string"
             },
@@ -12446,11 +12554,47 @@
           "additionalProperties": false,
           "properties": {
             "description": {
+              "const": "Road Transport",
+              "type": "string"
+            },
+            "value": {
+              "const": "commercial.transport.road",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
               "const": "Bus Shelter",
               "type": "string"
             },
             "value": {
               "const": "commercial.transport.road.bus",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
+              "const": "Road Transport Infrastructure",
+              "type": "string"
+            },
+            "value": {
+              "const": "commercial.transport.road.infrastructure",
               "type": "string"
             }
           },
@@ -12590,6 +12734,24 @@
           "additionalProperties": false,
           "properties": {
             "description": {
+              "const": "Road Transport Terminal",
+              "type": "string"
+            },
+            "value": {
+              "const": "commercial.transport.road.terminal",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
               "const": "Bus station",
               "type": "string"
             },
@@ -12644,11 +12806,47 @@
           "additionalProperties": false,
           "properties": {
             "description": {
+              "const": "Water Transport",
+              "type": "string"
+            },
+            "value": {
+              "const": "commercial.transport.water",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
               "const": "Harbour / Port / Dock / Dockyard / Slipway / Landing Stage / Pier / Jetty / Pontoon / Terminal / Berthing / Quay",
               "type": "string"
             },
             "value": {
               "const": "commercial.transport.water.dock",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
+              "const": "Ferry Terminal",
+              "type": "string"
+            },
+            "value": {
+              "const": "commercial.transport.water.dock.ferry",
               "type": "string"
             }
           },
@@ -12775,6 +12973,24 @@
             },
             "value": {
               "const": "commercial.transport.water.dock.tankerBerth",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
+              "const": "Waterway Infrastructure",
+              "type": "string"
+            },
+            "value": {
+              "const": "commercial.transport.water.infrastructure",
               "type": "string"
             }
           },
@@ -13256,6 +13472,24 @@
           "additionalProperties": false,
           "properties": {
             "description": {
+              "const": "Public Telephone",
+              "type": "string"
+            },
+            "value": {
+              "const": "commercial.utility.publicPhone",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
               "const": "Telephone Box",
               "type": "string"
             },
@@ -13387,6 +13621,24 @@
             },
             "value": {
               "const": "commercial.utility.water.floodControl",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
+              "const": "Water Pumping",
+              "type": "string"
+            },
+            "value": {
+              "const": "commercial.utility.water.pump",
               "type": "string"
             }
           },
@@ -16172,6 +16424,24 @@
           "additionalProperties": false,
           "properties": {
             "description": {
+              "const": "Pole / Pylon",
+              "type": "string"
+            },
+            "value": {
+              "const": "other.industrial.pylon",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
               "const": "Electricity Distribution Pole / Pylon",
               "type": "string"
             },
@@ -17072,11 +17342,47 @@
           "additionalProperties": false,
           "properties": {
             "description": {
+              "const": "Railway Support",
+              "type": "string"
+            },
+            "value": {
+              "const": "other.transport.rail",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
               "const": "Railway Buffer",
               "type": "string"
             },
             "value": {
               "const": "other.transport.rail.buffer",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
+              "const": "Railway Crossing",
+              "type": "string"
+            },
+            "value": {
+              "const": "other.transport.rail.crossing",
               "type": "string"
             }
           },
@@ -17167,6 +17473,24 @@
             },
             "value": {
               "const": "other.transport.rail.lighting",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
+              "const": "Rail Distance Marker",
+              "type": "string"
+            },
+            "value": {
+              "const": "other.transport.rail.marker",
               "type": "string"
             }
           },
@@ -17288,6 +17612,24 @@
           "additionalProperties": false,
           "properties": {
             "description": {
+              "const": "Road Support",
+              "type": "string"
+            },
+            "value": {
+              "const": "other.transport.road",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
               "const": "Road Drag",
               "type": "string"
             },
@@ -17311,6 +17653,24 @@
             },
             "value": {
               "const": "other.transport.road.infrastructure",
+              "type": "string"
+            }
+          },
+          "required": [
+            "value",
+            "description"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "description": {
+              "const": "Road Distance Marker",
+              "type": "string"
+            },
+            "value": {
+              "const": "other.transport.road.marker",
               "type": "string"
             }
           },
