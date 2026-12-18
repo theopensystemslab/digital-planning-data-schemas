@@ -44986,9 +44986,7 @@
       "additionalProperties": false,
       "properties": {
         "sentiment": {
-          "additionalProperties": {
-            "type": "number"
-          },
+          "additionalProperties": false,
           "description": "Comment number broken down by sentiment count",
           "properties": {
             "neutral": {
@@ -45478,9 +45476,7 @@
       "additionalProperties": false,
       "properties": {
         "sentiment": {
-          "additionalProperties": {
-            "type": "number"
-          },
+          "additionalProperties": false,
           "description": "Comment number broken down by sentiment count",
           "properties": {
             "amendmentsNeeded": {
