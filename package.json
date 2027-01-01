@@ -39,7 +39,7 @@
     "gts": "^7.0.0",
     "husky": "^8.0.0",
     "jsonschema": "^1.4.1",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.7",
     "typescript": "~6.0.3",
     "vitest": "^5.1.2"
   },
