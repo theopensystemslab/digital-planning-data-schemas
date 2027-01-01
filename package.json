@@ -44,7 +44,7 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "ajv": "^8.20.0",
+    "ajv": "^8.21.0",
     "ajv-formats": "^2.1.1",
     "ts-json-schema-generator": "2.3.0",
     "ts-node": "^10.9.2"
